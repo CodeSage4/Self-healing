@@ -1,0 +1,26 @@
+{
+  "name": "self-healing",
+  "version": "1.0.0",
+  "description": "This project is a Proof of Concept (PoC) for an AI-assisted self-healing automation framework built on **Playwright**, **Cucumber**, and **JavaScript**.",
+  "main": "index.js",
+  "scripts": {
+    "TC01": "npx cucumber-js framework/features --tags \"@TC01\"",
+    "regression": "set HEADED=true&& npx cucumber-js framework/features --tags \"@TC02\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodeSage4/Self-healing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CodeSage4/Self-healing/issues"
+  },
+  "homepage": "https://github.com/CodeSage4/Self-healing#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.1.1",
+    "@playwright/test": "^1.61.1",
+    "playwright": "^1.61.1"
+  }
+}

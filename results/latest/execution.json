@@ -1,0 +1,12 @@
+{
+  "status": "FAIL",
+  "scenario": "artifact-demo",
+  "url": "file:///C:/Users/Lenovo/Desktop/selfhealing%20in%20automation/Self-healing/demo/v1/index-after.html",
+  "startedAt": "2026-07-19T17:00:34.705Z",
+  "finishedAt": "2026-07-19T17:01:04.627Z",
+  "failedLocator": {
+    "role": "button",
+    "name": "Save"
+  },
+  "error": "locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Save' })\u001b[22m\n"
+}

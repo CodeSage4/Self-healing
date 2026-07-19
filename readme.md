@@ -85,29 +85,56 @@ Generate    Report
 ## Project Structure
 
 ```text
-project/
+Self-Healing-PoC/
 │
-├── features/
-├── step_definitions/
-├── pages/
+├── framework/          # Simulates the existing automation framework
+│   ├── features/
+│   ├── pages/
+│   ├── step_definitions/
+│   ├── reports/
+│   └── utils/
+│       ├── AIHealer.js
+│       ├── DOMCollector.js
+│       ├── ContextWriter.js
+│       ├── AIResponseReader.js
+│       └── RetryManager.js
 │
-├── utils/
-│   ├── AIHealer.js
-│   ├── domCapture.js
-│   ├── llm.js
-│   ├── retryLocator.js
-│   └── patchGenerator.js
+├── ai/                 # Simulates the AI reasoning layer
+│   ├── agent.md
+│   ├── prompts/
+│   ├── context/
+│   │   ├── latest/
+│   │   └── history/
+│   ├── output/
+│   └── examples/
 │
-├── healed/
-│   ├── dom.html
-│   ├── accessibility.json
-│   ├── screenshot.png
-│   ├── response.json
-│   └── patch.diff
+├── demo/               # Deterministic sample UI for PoC demos
+│   ├── v1/
+│   │   ├── index-before.html
+│   │   └── index-after.html
+│   └── v2/
+│       ├── index-before.html
+│       └── index-after.html
 │
+├── docs/
+│   ├── architecture.md
+│   ├── workflow.md
+│   ├── contracts.md
+│   ├── milestones.md
+│   ├── decisions.md
+│   └── README.md
+├── config.js
 ├── package.json
-└── README.md
+└── readme.md
 ```
+
+This project is now organized as two separate systems:
+
+- `framework/` contains the Playwright + Cucumber automation framework and context capture utilities.
+- `ai/` contains the offline AI reasoning contract and prompt definitions.
+
+The automation framework writes files to `ai/context/`.
+The AI agent reads files from `ai/context/` and writes suggestions to `ai/output/`.
 
 ---
 

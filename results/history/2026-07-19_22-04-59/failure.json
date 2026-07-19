@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "sessionId": "2026-07-19_22-04-59",
+  "failedLocator": {
+    "role": "button",
+    "name": "Save"
+  },
+  "url": "file:///C:/Users/Lenovo/Desktop/selfhealing%20in%20automation/Self-healing/demo/v1/index-after.html",
+  "testName": "locator failure demo",
+  "timestamp": "2026-07-19T16:34:59.930Z",
+  "files": {
+    "dom": "dom.html",
+    "accessibility": "accessibility.json",
+    "screenshot": "screenshot.png"
+  }
+}
